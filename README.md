@@ -9,7 +9,7 @@ Currently working at Knorr-Bremse TCI, Pune on the EP2002 Classic Rail Braking S
 🔗 Connect with Me
 
 <p>
-  <a href="./Pratik_Dhulubulu_Embedded_Software_Engineer.pdf" download>
+  <a href="[./Pratik_Dhulubulu_Embedded_Software_Engineer.pdf](https://drive.google.com/file/d/1h4xA09Ih9GZQy32TMmg2SDCijjwgv3Kd/view?usp=sharing)" download>
     <img src="https://img.shields.io/badge/Download_Resume-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/pratik-dhulubulu-embedded-software-engineer" target="_blank">
